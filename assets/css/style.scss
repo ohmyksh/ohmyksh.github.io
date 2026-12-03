@@ -36,7 +36,7 @@ section a.taste-link:hover, section a.taste-link:focus-visible {
 
 .social-links a {
   color: #333;
-  font-weight: 550;
+  font-weight: 480;
 }
 
 .social-links a:hover, .social-links a:focus-visible {
@@ -141,5 +141,11 @@ section a.taste-link:hover, section a.taste-link:focus-visible {
   .thought-link,
   .phil-title {
     font-size: 14.5px !important;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  .pub-venue {
+    font-size: 0.92em !important;
   }
 }
