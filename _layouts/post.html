@@ -2,15 +2,15 @@
 layout: default
 ---
 
-<small style="font-size:14px; display:block; margin-bottom:7px; ">{{ page.date | date: "%b %d, %Y" }}</small>
-<h1 class="post-title" style="font-size: 26px; margin-bottom: 40px; font-weight: 500; line-height: 1.35;">{{ page.title }}</h1>
+<small style="font-size:16px; display:block; margin-bottom:7px; ">{{ page.date | date: "%b %d, %Y" }}</small>
+<h1 class="post-title" style="font-size: 26px; margin-bottom: 16px; font-weight: 700; line-height: 1.35;">{{ page.title }}</h1>
 
 <style>
   .post-content blockquote {
-    color: #777;
-    border-left: 3px solid #ccc;
-    margin: 10px 0;
-    padding-left: 10px;
+    color: #0B47AB;
+    border-left: none;
+    margin: 0 0 10px 0;
+    padding-left: 0;
   }
   .post-content b, .post-content strong {
     font-weight: 500;
@@ -21,16 +21,6 @@ layout: default
     }
   }
 </style>
-<div class="post-content" style="color: #000; font-size: 16px;">
+<div class="post-content" style="color: #000; font-size: 17.5px; text-align: justify;">
   {{content}}
-</div>
-
-<div style="margin-top: 50px;">
-  <a href="{{ '/blog/' | relative_url }}"
-     class="back-link"
-     style="text-decoration:none; color:#000; border:none; padding:2px 4px; border-radius:0; font-size:18px; font-weight:700; line-height:1;"
-     aria-label="Back to List"
-     title="Back to List">
-     &larr;
-  </a>
 </div>
